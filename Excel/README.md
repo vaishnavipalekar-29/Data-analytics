@@ -30,3 +30,7 @@ The Excel workbook containing the dataset, analysis, charts, KPIs and dashboard 
 
 ## Author
 Created as a Data Analytics learning project.
+
+## Dashboard Preview
+
+![Airline Performance Dashboard](airline-dashboard.png.jpeg)
