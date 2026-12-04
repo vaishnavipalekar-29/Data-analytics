@@ -1,0 +1,9 @@
+Powerbi
+
+append: is use when we have same no. of columns and same column name
+merge: it is similar to join in MySQL I.e. when we have 2 tables with one common column
+
+2 types of schemas:
+
+Star schema and snowflakes schema
+
