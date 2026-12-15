@@ -1,31 +1,34 @@
-Airline Performance Dashboard – Excel
-Project Overview
-This project focuses on analysing airline performance using Microsoft Excel. The dashboard was created using a dataset containing 8,000 flight records.
+# Airline Performance Dashboard
 
-Project Objectives
-Analyse flight trends and airline performance.
-Understand flight delays and cancellations.
-Compare performance across different airlines.
-Present key insights through an interactive dashboard.
-Tools & Techniques Used
-Microsoft Excel
-PivotTables and PivotCharts
-KPI Cards
-Slicers for interactive filtering
-Data Analysis and Data Visualization
-Dashboard Features
-Monthly Flight Trends
-Flights by Airline
-Delayed Flights by Airline
-Cancelled vs Non-Cancelled Flights
-Flights by Scheduled Departure Hour
-Average Arrival Delay by Airline
-Top 5 Origin Airports by Flight Count
-Project File
-The Excel workbook containing the dataset, analysis, charts, KPIs and dashboard is available in this repository.
+## Project Overview
+An interactive Excel dashboard project designed to analyse airline performance, flight delays, cancellations, and flight trends using data analysis and visualisation.
 
-Author
-Created as a Data Analytics learning project.
+## Tools & Technologies
+- Microsoft Excel
+- PivotTables
+- PivotCharts
+- Slicers
+- Excel Functions
+- Data Analysis
 
-Dashboard Preview
-Airline Performance Dashboard
+## Key Dashboard Features
+- Monthly Flight Trends
+- Flights by Airline
+- Delayed Flights by Airline
+- Cancelled vs Non-Cancelled Flights
+- Flights by Scheduled Departure Hour
+- Average Arrival Delay by Airline
+- Top 5 Origin Airports by Flight Count
+
+## Key Performance Indicators (KPIs)
+- Total Flights
+- Delayed Flights
+- Cancelled Flights
+- Average Arrival Delay
+- Airline Performance Metrics
+
+## Interactivity
+The dashboard includes interactive slicers to filter and analyse flight data dynamically.
+
+## Project Objective
+To transform raw flight data into meaningful insights through an interactive Excel dashboard, helping users understand airline performance, flight delays, and cancellation patterns.
