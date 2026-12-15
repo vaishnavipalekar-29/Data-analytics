@@ -32,3 +32,7 @@ The dashboard includes interactive slicers to filter and analyse flight data dyn
 
 ## Project Objective
 To transform raw flight data into meaningful insights through an interactive Excel dashboard, helping users understand airline performance, flight delays, and cancellation patterns.
+
+## Dashboard Preview
+
+![Airline Performance Dashboard](airline-dashboard.png)
