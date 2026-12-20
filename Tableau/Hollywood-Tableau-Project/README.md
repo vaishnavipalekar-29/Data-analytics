@@ -20,3 +20,7 @@ An interactive Tableau dashboard analysing Hollywood films, studios, genres, pro
 
 ## Project Objective
 To explore Hollywood film performance and present meaningful insights through interactive data visualisations.
+
+## Dashboard Preview
+
+![Hollywood Stories Dashboard](Hollywood-Stories-Dashboard.png)
