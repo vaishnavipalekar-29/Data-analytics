@@ -35,4 +35,4 @@ To transform raw flight data into meaningful insights through an interactive Exc
 
 ## Dashboard Preview
 
-![Airline Performance Dashboard](Screenshot 2026-12-03 124734.png)
+![Airline Excel Dashboard](Airline%20Excel%20Dashboard.png)
