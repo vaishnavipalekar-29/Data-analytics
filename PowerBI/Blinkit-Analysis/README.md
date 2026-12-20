@@ -21,3 +21,11 @@ An interactive Power BI dashboard project focused on analysing Blinkit's sales d
 
 ## Key Features
 Interactive dashboard with visualisations and filters to explore sales data.
+
+## Dashboard Preview
+
+### Dashboard 1
+![Blinkit Dashboard 1](Blinkit%20Dashboard_1.png)
+
+### Dashboard 2
+![Blinkit Dashboard 2](Blinkit%20Dashboard_2.png)
